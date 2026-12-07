@@ -1,25 +1,72 @@
+# ==========================================
 # Sliver artifacts — NEVER commit
+# ==========================================
 sliver-c2/configs/*.cfg
 sliver-c2/implants/
-*.exe
-*.bin
 sliver-server
 sliver-client
 
+# Executables and binaries
+*.exe
+*.bin
+
+# ==========================================
+# Build artifacts — CMake / C / C++
+# ==========================================
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+
+# ==========================================
 # Python
+# ==========================================
 __pycache__/
 *.pyc
 .venv/
 venv/
 
-# Lab data
+# ==========================================
+# Lab data and generated results
+# ==========================================
 logs/*.log
 logs/*.json
 *.xml
 *.jsonl
 
-# IDE
+# ==========================================
+# IDE and editor
+# ==========================================
 .vscode/
+.idea/
 *.swp
+*.swo
+
+# ==========================================
+# Monitoring dashboard output
+# ==========================================
 monitoring/dashboard/output/*.png
-monitoring/dashboard/output/*.png
+
+# ==========================================
+# Generated payloads and compiled artifacts
+# ==========================================
+payloads/*.elf
+payloads/stub*
+payloads/*.bin
+
+# ==========================================
+# Generated Sliver credentials and profiles
+# ==========================================
+# Ignore only generated profiles containing private credentials.
+# Add an exact filename here after inspecting its contents.
